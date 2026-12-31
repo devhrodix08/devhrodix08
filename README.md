@@ -1,20 +1,15 @@
-# Unique Commit for devhrodix08
+<!-- profile:generated -->
+# Hi, I'm devhrodix08
 
-Random data: xxxxxxxxxx
-Date: 2026-08-10
+Software engineer focused on devhrodix08 and clean tooling.
 
-<!-- docs:deployment:174133ad -->
-## Deployment
+### Currently working on
 
-A deployment should start from a tagged and tested revision.
+- Personal workspace for experiments.
 
-- Prepare the configuration before the rollout.
-<!-- /docs:deployment:174133ad -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=devhrodix08&theme=tokyonight" />
 
-<!-- docs:development:88648177 -->
-## Development
+<img src="https://streak-stats.demolab.com?user=devhrodix08&theme=tokyonight&hide_border=true" height="150" />
 
-Local development for devhrodix08 should stay reproducible; pin tool versions where possible.
+<img src="https://github-profile-trophy.vercel.app/?username=devhrodix08&theme=tokyonight&no-frame=true&row=1&column=4" />
 
-- Update the documentation when the interface changes.
-<!-- /docs:development:88648177 -->
